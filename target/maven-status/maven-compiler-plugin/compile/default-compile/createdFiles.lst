@@ -1,3 +1,6 @@
+controllers\ArticleServlet.class
+services\ArticleService.class
+controllers\HelloServlet.class
+models\Article.class
 com\mycompany\stockmanager\JakartaRestConfiguration.class
 com\mycompany\stockmanager\resources\JakartaEE11Resource.class
-controllers\HelloServlet.class
