@@ -1,0 +1,3 @@
+com\mycompany\stockmanager\JakartaRestConfiguration.class
+com\mycompany\stockmanager\resources\JakartaEE11Resource.class
+controllers\HelloServlet.class
